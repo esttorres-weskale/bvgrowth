@@ -4,347 +4,303 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BvGrowth — Performance & Affiliate Marketing</title>
-<meta name="claude:search" content="Landing page for BvGrowth, a performance and affiliate marketing agency that buys paid traffic on Meta, TikTok, X, Snapchat, Google and YouTube. Editorial report look on white and warm grey with an electric violet accent, a hero cluster of revenue report cards, a live metrics ticker, services, process, case studies, FAQ and a contact form. Agency website, paid media, media buying.">
+<meta name="claude:search" content="Landing page for BvGrowth, a performance and affiliate marketing agency running paid traffic on Meta, TikTok, X, Snapchat, Google and YouTube. Dark night hero with a glowing violet-blue growth curve, bento services grid, model comparison table, case study rows, timeline and contact form. Agency website, paid media, growth marketing.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: quiet, numerate, editorial — a growth desk that reports in revenue (Ventriloc / Brex / Ramp references).
-   IDEA: the agency's monthly performance report: paper, hairlines, one green growth line.
-   PICTURE: hero cluster of three overlapping report cards — revenue by channel, $100M+ total, channel mix.
-   COLOUR and TYPE: white + ash #efefef + ivory #ebe6dd, graphite #202020, electric violet #5b3cff, indigo #3a22c9; night #0b0820 bookends. Inter Tight 400 headings + Inter body.
-   LAYOUT: 1200px column, 80–120px bands alternating white / ash, dark ticker band and dark footer as bookends. */
+/* VOICE: confident, numerate, a little electric — a growth desk working at night.
+   IDEA: a growth curve on a trading screen: dark glass, one neon line that only goes up.
+   PICTURE: full-width hero chart, a violet-to-blue curve with each ad platform switched on along it.
+   COLOUR and TYPE: night #0a0a1f, neon violet #6d4aff into electric blue #3d7bff, cool paper #f6f6fb; Manrope 700/800 + Inter.
+   LAYOUT: dark hero and timeline bands bracket light bento, table and case rows; pill buttons; 1200px column. */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0e0f12);--ash:light-dark(#efefef,#17181c);--fog:light-dark(#f5f5f5,#141519);--ivory:light-dark(#ece9ff,#1a1638);
---card:light-dark(#ffffff,#1a1b20);--ink:light-dark(#202020,#f1efea);--steel:light-dark(#4d4d4d,#bdbab3);--slate:light-dark(#828282,#8d8a84);
---line:light-dark(#e8e8e8,#2a2b31);--em:#5b3cff;--brass:light-dark(#3a22c9,#a99bff);--abyss:#0b0820;--btn:light-dark(#202020,#f1efea);--btnt:light-dark(#fff,#111)}
+--bg:light-dark(#ffffff,#0c0c1c);--paper:light-dark(#f6f6fb,#111126);--card:light-dark(#ffffff,#15152c);
+--ink:light-dark(#0e0e1a,#eeeefb);--mute:light-dark(#5a5a72,#a4a4c0);--line:light-dark(#e4e4ef,#26264a);
+--night:#0a0a1f;--v:#6d4aff;--b:#3d7bff;--vt:light-dark(#5534f0,#a593ff);--glow:#8f7bff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;letter-spacing:-.005em;overflow-x:clip}
-h1,h2,h3,.d{font-family:"Inter Tight",Inter,sans-serif;font-weight:400;letter-spacing:-.02em}
-h1{font-size:clamp(44px,6.4vw,76px);line-height:.95;margin:0 0 24px;text-wrap:balance}
-h2{font-size:clamp(32px,4vw,48px);line-height:1.05;margin:0 0 16px;text-wrap:balance}
-h3{font-size:22px;line-height:1.2;margin:0 0 10px}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{background:#0a0a1f}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(42px,6.6vw,84px);line-height:1;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.04;font-weight:800;text-wrap:balance;margin-bottom:16px}
+h3{font-size:21px;line-height:1.2;font-weight:700;margin-bottom:8px}
 p{margin:0 0 14px}a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto}
 .band{padding:clamp(64px,8vw,120px) max(5vw,16px)}
-.ashb{background:var(--ash)}
-.lead{font-size:18px;line-height:1.5;color:var(--steel);max-width:58ch}
-.u{text-decoration:underline;text-decoration-color:var(--em);text-underline-offset:4px;text-decoration-thickness:1.5px}
-.em{color:var(--em)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:0;font:400 16px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;text-decoration:none;border:1px solid var(--btn);cursor:pointer;transition:background .3s,color .3s}
-.b1{background:var(--btn);color:var(--btnt)}.b1:hover{background:var(--em);border-color:var(--em);color:#fff}
-.b2{background:transparent;color:var(--ink)}.b2:hover{background:var(--ash)}
-:focus-visible{outline:2px solid var(--em);outline-offset:3px}
-/* announcement + nav */
-.ann{background:#150f3a;color:#fff;font-size:13px;text-align:center;padding:9px 16px}
-.ann a{color:var(--em);text-decoration:none;font-weight:500}
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
-.logo{font:500 21px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:9px}
-.logo i{width:12px;height:12px;border-radius:50%;background:var(--em);display:block}
-.pillnav{display:flex;gap:4px;background:var(--ash);border-radius:200px;padding:5px;margin:0 auto}
-.pillnav a{text-decoration:none;font:400 15px "Inter Tight",sans-serif;padding:8px 16px;border-radius:200px;color:var(--ink)}
-.pillnav a:hover{background:var(--card)}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.lead{font-size:18px;color:var(--mute);max-width:56ch}
+.kick{display:inline-flex;align-items:center;gap:8px;font:600 14px Manrope,sans-serif;color:var(--vt);margin-bottom:18px}
+.kick::before{content:"";width:18px;height:2px;background:linear-gradient(90deg,var(--v),var(--b))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.bn{background:linear-gradient(100deg,var(--v),var(--b));color:#fff;box-shadow:0 8px 28px -8px rgba(109,74,255,.7)}
+.bn:hover{transform:translateY(-1px);box-shadow:0 12px 34px -8px rgba(109,74,255,.9)}
+.bg{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.bg:hover{background:rgba(255,255,255,.14)}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(10,10,31,.94);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:28px;padding:14px max(5vw,16px)}
+.logo{font:800 22px Manrope,sans-serif;letter-spacing:-.04em;text-decoration:none;display:flex;align-items:center;gap:10px;color:#fff}
+.logo svg{flex:none}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{text-decoration:none;font:600 15px Manrope,sans-serif;opacity:.75;padding:8px 0}.links a:hover{opacity:1}
+nav .btn{min-height:42px;padding:0 20px;font-size:15px}
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
-.tagl{font:400 14px "Inter Tight",sans-serif;color:var(--brass);margin-bottom:22px;display:flex;align-items:center;gap:8px}
-.tagl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--em)}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 0}
-.cluster{position:relative;min-height:540px}
-.dc{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.dc small{display:block;font-size:13px;color:var(--slate)}
-.c1{right:0;top:0;width:86%;height:310px;background:var(--fog)}
-.c1 svg{display:block;width:100%;height:210px;margin-top:10px}
-.c2{left:0;top:270px;width:42%;border-radius:6px 0 0 0;background:var(--ivory);border:0}
-.c2 b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:10px 0 6px}
-.c2 span{font-size:13px;color:var(--steel)}
-.c3{right:0;bottom:0;width:55%}
-.mix{display:grid;gap:9px;margin-top:12px}
-.mix div{display:grid;grid-template-columns:72px minmax(0,1fr) 38px;gap:10px;align-items:center;font-size:13px}
-.mix i{height:6px;background:var(--line);border-radius:3px;position:relative;overflow:hidden}
-.mix i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--c,var(--ink));border-radius:3px}
-.mix em{font-style:normal;text-align:right;color:var(--steel)}
-.legend{display:flex;gap:14px;font-size:12px;color:var(--steel);margin-top:4px;flex-wrap:wrap}
-.legend span::before{content:"";display:inline-block;width:10px;height:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
-/* platform strip */
-.strip{padding:36px max(5vw,16px);border-bottom:1px solid var(--line)}
-.strip .wrap{display:flex;align-items:center;gap:18px clamp(24px,4.5vw,64px);flex-wrap:wrap}
-.strip small{font:400 13px "Inter Tight",sans-serif;color:var(--brass);flex-basis:100%}
-.strip span{font:400 clamp(20px,2.2vw,26px) "Inter Tight",sans-serif;letter-spacing:-.03em}
-/* section heads + grids */
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:48px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.cell{padding:36px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cell p{color:var(--steel);font-size:15.5px}
-.ic{color:var(--ink);margin-bottom:28px}.ic svg{display:block}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.tags em{font-style:normal;font-size:13px;padding:4px 12px;border-radius:20px;background:var(--ash);color:var(--steel)}
-/* models */
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-.model{border-radius:6px 0 0 0;padding:clamp(32px,4vw,60px);padding-top:clamp(36px,5vw,70px);background:var(--card)}
-.model.dk{background:var(--abyss);color:#fff}
-.model.dk p,.model.dk li{color:rgba(255,255,255,.72)}
-.model ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px;border-top:1px solid var(--line);padding-top:20px}
-.model.dk ul{border-color:rgba(255,255,255,.14)}
-.model li{padding-left:22px;position:relative;color:var(--steel);font-size:15.5px}
-.model li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--em)}
-.lbl{font:400 14px "Inter Tight",sans-serif;color:var(--brass);display:block;margin-bottom:18px}
-.model.dk .lbl{color:#a99bff}.model.dk li::before{background:#8b74ff}.track b em{color:#8b74ff!important}
-.model h3{font-size:clamp(26px,2.6vw,32px)}
-/* ticker */
-.tick{background:#100b2b;color:#fff;overflow:hidden;padding:18px 0;border-block:1px solid #000}
-.track{display:flex;gap:56px;width:max-content;animation:mv 40s linear infinite}
-.track div{display:flex;gap:12px;align-items:baseline;white-space:nowrap}
-.track small{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9a93c9}
-.track b{font:400 18px "Inter Tight",sans-serif}
-.track b em{font-style:normal;color:var(--em)}
+.hero{background:var(--night);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto;height:120%;background:radial-gradient(50% 45% at 70% 60%,rgba(109,74,255,.35),transparent 70%),radial-gradient(35% 35% at 20% 10%,rgba(61,123,255,.22),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.htop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.hero .kick{color:#b7a9ff}
+.hero .lead{color:rgba(255,255,255,.72);margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.chart{position:relative;height:clamp(300px,38vw,440px);margin-top:clamp(36px,5vw,64px)}
+.chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.draw{stroke-dasharray:3000;stroke-dashoffset:3000;animation:dr 2.4s cubic-bezier(.3,.7,.2,1) .2s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.track{animation:none!important}html{scroll-behavior:auto}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.12);position:relative}
+.stats div{padding:22px 20px 26px 0}
+.stats b{display:block;font:800 clamp(26px,3vw,38px)/1.1 Manrope,sans-serif;letter-spacing:-.04em}
+.stats span{font-size:14px;color:rgba(255,255,255,.6)}
+.cap{position:absolute;right:0;bottom:8px;font-size:12px;color:rgba(255,255,255,.4)}
+/* platform marquee */
+.plat{border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0}
+.track{display:flex;gap:14px;width:max-content;animation:mv 36s linear infinite}
+.track span{font:700 17px Manrope,sans-serif;padding:10px 22px;border-radius:999px;background:var(--paper);white-space:nowrap}
+.track span.x{background:none;color:var(--mute);font-weight:600}
 @keyframes mv{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+/* bento */
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 64px;align-items:end;margin-bottom:44px}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.tile{background:var(--paper);border-radius:24px;padding:30px;position:relative;overflow:hidden}
+.tile p{color:var(--mute);font-size:15.5px;margin:0}
+.t1{grid-column:span 4;background:var(--night);color:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.t1 p{color:rgba(255,255,255,.7);max-width:46ch}
+.t1::after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(109,74,255,.55),transparent 65%)}
+.t2{grid-column:span 2}.t3,.t4,.t5{grid-column:span 2}.t6{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.num{font:800 44px/1 Manrope,sans-serif;letter-spacing:-.05em;background:linear-gradient(100deg,var(--v),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:18px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1;margin-bottom:18px}
+.chips em{font-style:normal;font:600 13px Manrope,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--card);color:var(--vt);margin-bottom:26px;box-shadow:0 0 0 1px var(--line)}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font:600 14px Manrope,sans-serif}
+.flow span{padding:8px 14px;border-radius:12px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.flow i{font-style:normal;color:var(--vt)}
+/* compare */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.cmp th,.cmp td{padding:20px 24px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font:800 20px Manrope,sans-serif;letter-spacing:-.03em;background:var(--paper)}
+.cmp thead th small{display:block;font:500 14px Inter,sans-serif;color:var(--mute);letter-spacing:0;margin-top:4px}
+.cmp thead th.hl{background:var(--night);color:#fff}.cmp thead th.hl small{color:#b7a9ff}
+.cmp td:first-child{font:700 15px Manrope,sans-serif;color:var(--mute);width:24%}
+.cmp td{font-size:15.5px}
 /* cases */
-.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.case{background:var(--card);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;overflow:hidden}
-.case .top{padding:26px 26px 0;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-.case .top small{font-size:13px;color:var(--brass);font-family:"Inter Tight",sans-serif}
-.case .top h3{margin:6px 0 0;font-size:20px}
-.case .big{font:400 clamp(46px,4.4vw,60px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;padding:30px 26px 6px}
-.case .bl{padding:0 26px;color:var(--steel);font-size:14px}
-.case svg{display:block;width:100%;height:70px;margin-top:18px}
-.case dl{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--line)}
-.case dl div{padding:16px 26px}.case dl div+div{border-left:1px solid var(--line)}
-.case dt{font-size:13px;color:var(--slate)}.case dd{margin:2px 0 0;font:400 22px "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
-.case .how{padding:20px 26px 28px;font-size:15px;color:var(--steel);margin:0;border-top:1px solid var(--line)}
-.note{font-size:13px;color:var(--slate);margin-top:20px}
-/* revenue */
-.rev{background:var(--ivory)}
-.rev .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 64px;align-items:end}
-.rev .num{font:400 clamp(84px,15vw,200px)/.85 "Inter Tight",sans-serif;letter-spacing:-.06em}
-.rev .num em{font-style:normal;color:var(--em)}
-.rev p{font-size:18px;color:var(--steel)}
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.step{border-top:1px solid var(--ink);padding-top:22px}
-.step b{font:400 14px "Inter Tight",sans-serif;color:var(--brass);display:block;margin-bottom:28px}
-.step p{color:var(--steel);font-size:15.5px}
+.cases{display:grid;gap:16px}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;padding:34px;border-radius:24px;background:var(--paper);align-items:center}
+.case .big{font:800 clamp(48px,6vw,76px)/.95 Manrope,sans-serif;letter-spacing:-.05em}
+.case .big small{display:block;font:500 15px Inter,sans-serif;letter-spacing:0;color:var(--mute);margin-top:10px}
+.case .tag{font:700 13px Manrope,sans-serif;color:var(--vt);margin-bottom:8px;display:block}
+.case p{color:var(--mute);font-size:15.5px;margin:0}
+.case dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
+.case dl div{background:var(--card);border-radius:16px;padding:14px 16px}
+.case dt{font-size:13px;color:var(--mute)}.case dd{margin:0;font:800 22px Manrope,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+/* timeline */
+.tl{background:var(--night);color:#fff}
+.tl .lead{color:rgba(255,255,255,.7)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative;margin-top:20px}
+.steps::before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:linear-gradient(90deg,var(--v),var(--b),rgba(61,123,255,.1))}
+.step{position:relative;padding-top:44px}
+.step::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:var(--night);box-shadow:inset 0 0 0 3px var(--glow),0 0 18px rgba(143,123,255,.8)}
+.step b{font:700 14px Manrope,sans-serif;color:#b7a9ff;display:block;margin-bottom:8px}
+.step p{color:rgba(255,255,255,.66);font-size:15.5px}
 /* faq */
-.faqw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 64px}
-details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;font:400 20px/1.3 "Inter Tight",sans-serif;letter-spacing:-.02em;position:relative}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+details{background:var(--paper);border-radius:20px;padding:0 24px}
+summary{cursor:pointer;list-style:none;padding:22px 34px 22px 0;font:700 18px/1.35 Manrope,sans-serif;letter-spacing:-.02em;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:8px;top:30px;width:12px;height:12px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(45deg);transition:transform .3s}
-details[open] summary::after{transform:rotate(225deg);top:36px}
-details p{color:var(--steel);padding-bottom:10px;max-width:64ch}
+summary::after{content:"+";position:absolute;right:0;top:16px;font:500 26px Inter,sans-serif;color:var(--vt);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);font-size:15.5px;padding-bottom:8px}
 /* contact */
-.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--card);border-radius:6px 0 0 0;padding:clamp(24px,4vw,48px)}
-label{display:grid;gap:6px;font-size:14px;font-weight:500}
-label.f{grid-column:1/-1}
-input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
-input:hover,select:hover,textarea:hover{border-color:var(--slate)}
-textarea{min-height:112px;resize:vertical}
-.seg{display:flex;gap:6px;flex-wrap:wrap;grid-column:1/-1;background:var(--ash);border-radius:200px;padding:5px;justify-self:start}
-.seg label{display:flex;align-items:center;border-radius:200px;padding:0 16px;min-height:40px;cursor:pointer;font:400 15px "Inter Tight",sans-serif}
+.ct{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.ct::before{content:"";position:absolute;left:-10%;bottom:-40%;width:70%;height:110%;background:radial-gradient(closest-side,rgba(109,74,255,.35),transparent);pointer-events:none}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);position:relative}
+.ct .lead{color:rgba(255,255,255,.72)}
+.pts{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.pts li{display:flex;gap:12px;color:rgba(255,255,255,.82)}
+.pts li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:rgba(255,255,255,.05);border-radius:28px;padding:clamp(22px,3vw,34px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+label{display:grid;gap:6px;font-size:14px;font-weight:500;color:rgba(255,255,255,.8)}
+.f{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
+select option{color:#111}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.4)}
+.seg{display:flex;gap:8px;flex-wrap:wrap;grid-column:1/-1}
+.seg label{display:flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;cursor:pointer;font:700 14px Manrope,sans-serif;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#fff}
 .seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
-.seg label:has(input:checked){background:var(--card);box-shadow:0 0 0 1px var(--line)}
-.seg label:has(input:focus-visible){outline:2px solid var(--em)}
-form .btn{justify-content:center;grid-column:1/-1}
-#ok{grid-column:1/-1;margin:0;font-size:15px;color:var(--steel)}
-#ok.y{color:var(--ink)}#ok.y::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--em);margin-right:8px}
-.ctl{display:grid;margin-top:36px;border-top:1px solid var(--line)}
-.ctl div{padding:18px 0;border-bottom:1px solid var(--line)}
-.ctl b{display:block;font:400 18px "Inter Tight",sans-serif;letter-spacing:-.02em}.ctl span{color:var(--steel);font-size:15px}
-footer{background:var(--abyss);color:#b9bbc6;padding:64px max(5vw,16px) 40px;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
-footer .logo{color:#fff;margin-bottom:14px}
-footer h4{color:#fff;font:500 14px Inter,sans-serif;margin:0 0 12px}
-footer a{display:block;text-decoration:none;padding:4px 0}footer a:hover{color:#fff}
-footer .bot{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#8b8d98;font-size:13px}
-@media(max-width:1000px){.pillnav{display:none}nav .btn{margin-left:auto}}
-@media(max-width:900px){.hero .wrap,.head,.split,.contact,.faqw,.rev .wrap{grid-template-columns:minmax(0,1fr)}.cases{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div:first-child{grid-column:1/-1}}
-@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.cluster{min-height:0;display:grid;gap:12px}.dc{position:static;width:auto!important;height:auto!important}.c1 svg{height:160px}nav .btn{padding:0 14px;font-size:14px}}
+.seg label:has(input:checked){background:#fff;color:var(--night)}
+.seg label:has(input:focus-visible){outline:3px solid var(--glow)}
+form .btn{grid-column:1/-1}
+#ok{grid-column:1/-1;margin:0;font-size:15px;color:#cfc6ff}
+footer{background:#06061a;color:rgba(255,255,255,.6);padding:40px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:16px 40px;flex-wrap:wrap;align-items:center}
+footer .fl{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+@media(max-width:960px){.links{display:none}nav .btn{margin-left:auto}.htop,.head,.ct .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t1,.t6{grid-column:span 2}.t2,.t3,.t4,.t5{grid-column:span 1}.case{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.case dl{grid-column:1/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.steps::before{display:none}.faq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bento{grid-template-columns:minmax(0,1fr)}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 1}.t6{grid-template-columns:minmax(0,1fr)}.case{grid-template-columns:minmax(0,1fr);padding:24px}.steps{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.cmp{font-size:14px}.cmp th,.cmp td{padding:14px}.cmp td:first-child{width:30%}.cmp thead th{font-size:16px}.cap{display:none}}
 </style>
 </head>
 <body>
-<div class="ann">Now onboarding Q1 2027 brands and CPA offers.</div>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><i></i>BvGrowth</a>
-  <div class="pillnav"><a href="#services">Services</a><a href="#model">How we work</a><a href="#cases">Case studies</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
-  <a class="btn b1" href="#contact">Book a call</a>
+  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#6d4aff"/><stop offset="1" stop-color="#3d7bff"/></linearGradient></defs><rect width="26" height="26" rx="8" fill="url(#lg)"/><path d="M6 18l5-5 3 3 6-7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>BvGrowth</a>
+  <div class="links"><a href="#services">Services</a><a href="#models">Models</a><a href="#cases">Results</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+  <a class="btn bn" href="#contact">Book a call</a>
 </div></nav>
 
 <header class="hero band" id="top"><div class="wrap">
-  <div>
-    <div class="tagl">Performance &amp; affiliate marketing</div>
-    <h1>Growth you can measure in revenue.</h1>
-    <p class="lead">BvGrowth runs performance and affiliate campaigns on Meta, TikTok, X, Snapchat, Google and YouTube. We plan the spend, make the creative and answer for <span class="u">every dollar it returns</span>.</p>
-    <div class="cta"><a class="btn b1" href="#contact">Book a strategy call</a><a class="btn b2" href="#cases">See case studies</a></div>
+  <div class="htop">
+    <div>
+      <div class="kick">Performance &amp; affiliate marketing</div>
+      <h1>We turn ad spend into a growth curve.</h1>
+    </div>
+    <div>
+      <p class="lead">BvGrowth runs paid traffic on Meta, TikTok, X, Snapchat, Google and YouTube. We plan the budget, make the creative and answer for every dollar it returns.</p>
+      <div class="cta"><a class="btn bn" href="#contact">Book a strategy call</a><a class="btn bg" href="#cases">See results</a></div>
+    </div>
   </div>
-  <div class="cluster" aria-label="Sample performance report cards">
-    <div class="dc c1"><small>Attributed revenue by channel · sample account</small>
-      <div class="legend"><span style="--c:var(--em)">Paid social</span><span style="--c:var(--brass)">Search &amp; YouTube</span></div>
-      <svg id="ch" viewBox="0 0 400 210" preserveAspectRatio="none" aria-hidden="true"></svg></div>
-    <div class="dc c2"><small>Revenue generated</small><b>$100M<span class="em" style="font-size:inherit;color:var(--em)">+</span></b><span>for brands and offers we've grown</span></div>
-    <div class="dc c3"><small>Spend mix this month · sample</small><div class="mix" id="mx"></div></div>
+  <div class="chart" id="hc" aria-label="Illustrative growth curve with ad platforms added along the way"><svg id="hs"></svg><span class="cap">Illustrative</span></div>
+  <div class="stats">
+    <div><b>$100M+</b><span>revenue generated</span></div>
+    <div><b>6</b><span>ad platforms, one budget</span></div>
+    <div><b>2</b><span>ways to work: managed or CPA</span></div>
+    <div><b>Weekly</b><span>creative drops and reporting</span></div>
   </div>
 </div></header>
 
-<div class="strip"><div class="wrap">
-  <small>Where we run your growth</small>
-  <span>Meta</span><span>TikTok</span><span>X</span><span>Snapchat</span><span>Google</span><span>YouTube</span>
-</div></div>
+<div class="plat" aria-label="Platforms"><div class="track" id="pt"></div></div>
 
 <section class="band" id="services"><div class="wrap">
   <div class="head">
-    <h2>Everything a paid growth engine needs, in one team.</h2>
-    <p class="lead">Most brands stitch together a media buyer, a creative shop and an affiliate network. We run all of it under one roof, so every dollar is planned, made and measured against the same number: profitable revenue.</p>
+    <div><div class="kick">What we do</div><h2>A complete paid growth team.</h2></div>
+    <p class="lead">Media buying, creative, funnels, tracking and affiliate partnerships under one roof, measured against one number: profitable revenue.</p>
   </div>
-  <div class="grid" id="svc"></div>
+  <div class="bento">
+    <div class="tile t1"><div class="chips"><em>Meta</em><em>TikTok</em><em>X</em><em>Snapchat</em><em>Google</em><em>YouTube</em></div><h3 style="font-size:28px;position:relative">Paid social &amp; search</h3><p style="position:relative">Six platforms planned as one budget, moved daily to whatever returns best. No channel silos, no agency per platform.</p></div>
+    <div class="tile t2"><span class="num">CPA</span><h3>Affiliate marketing</h3><p>We put our own budget behind your offer and get paid per sale, lead or install.</p></div>
+    <div class="tile t3"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M10 8.5v6l5-3z"/></svg></div><h3>Creative studio</h3><p>UGC, hooks, statics and video made for each platform. New concepts every week.</p></div>
+    <div class="tile t4"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M8 13h8M8 17h5"/></svg></div><h3>Landing pages &amp; funnels</h3><p>Advertorials, quizzes and pre-landers matched to the ad, tested until conversion moves.</p></div>
+    <div class="tile t5"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Tracking &amp; attribution</h3><p>Pixels, Conversions API and server-side events, so platforms optimize on real sales.</p></div>
+    <div class="tile t6"><div><h3>How a winner scales</h3><p>Every ad follows the same loop. What survives gets budget, new markets and new platforms.</p></div><div class="flow"><span>Hook</span><i>→</i><span>Test</span><i>→</i><span>Winner</span><i>→</i><span>Scale</span><i>→</i><span>New platform</span></div></div>
+  </div>
 </div></section>
 
-<div class="tick" aria-label="Platforms and figures"><div class="track" id="tk"></div></div>
-
-<section class="band ashb" id="model"><div class="wrap">
+<section class="band" id="models" style="background:var(--paper)"><div class="wrap">
   <div class="head">
-    <h2>Choose how we grow together.</h2>
-    <p class="lead">Pick the model that fits your margins and how much risk you want to share. Many clients start on one and add the other.</p>
+    <div><div class="kick">Models</div><h2>Two ways to work with us.</h2></div>
+    <p class="lead">Pick the model that fits your margins and how much risk you want to share. Many clients start with one and add the other.</p>
   </div>
-  <div class="split">
-    <div class="model">
-      <span class="lbl">Performance media</span>
-      <h3>We run your ad accounts.</h3>
-      <p class="lead" style="font-size:16px">Full-funnel paid media across six platforms, on your accounts and your budget, with fees that grow only when your revenue does.</p>
-      <ul><li>Channel mix and budget plan built around your target CAC or ROAS</li><li>Weekly creative drops and structured testing</li><li>Server-side tracking, clean attribution, one shared dashboard</li><li>Fees tied to spend tiers and performance thresholds</li></ul>
-    </div>
-    <div class="model dk">
-      <span class="lbl">Affiliate · pay per result</span>
-      <h3>We buy the traffic. You pay per sale.</h3>
-      <p>We put our own budget behind your offer and get paid on CPA or revenue share. You only pay for customers we actually deliver.</p>
-      <ul><li>CPA, CPL or revenue-share payouts</li><li>Our media spend, our risk</li><li>Compliant creative and landing pages, approved by you</li><li>E-commerce, gadgets, health, apps and lead gen offers</li></ul>
-    </div>
-  </div>
+  <div style="overflow-x:auto"><table class="cmp">
+    <thead><tr><th></th><th>Managed media<small>We run your ad accounts</small></th><th class="hl">Affiliate<small>You pay per result</small></th></tr></thead>
+    <tbody>
+      <tr><td>Who funds the ads</td><td>You, on your own ad accounts</td><td>We do, with our own budget</td></tr>
+      <tr><td>How we get paid</td><td>Fee tied to spend tiers and performance thresholds</td><td>CPA, CPL or revenue share</td></tr>
+      <tr><td>Creative &amp; funnels</td><td>Included: weekly drops and structured tests</td><td>Included, approved by you before launch</td></tr>
+      <tr><td>Reporting</td><td>Live dashboard plus weekly review</td><td>Delivered sales, leads or installs</td></tr>
+      <tr><td>Best for</td><td>Brands scaling past $20k a month in ad spend</td><td>Offers in e-commerce, gadgets, health, apps and lead gen</td></tr>
+    </tbody>
+  </table></div>
 </div></section>
 
 <section class="band" id="cases"><div class="wrap">
   <div class="head">
-    <h2>Case studies.</h2>
+    <div><div class="kick">Results</div><h2>Case studies.</h2></div>
     <p class="lead">Selected accounts behind the $100M+. Brand names are withheld under NDA; full breakdowns are shared on a call.</p>
   </div>
   <div class="cases" id="cs"></div>
   <p class="note">Sample figures for layout. Replace with the real numbers from each account before launch.</p>
 </div></section>
 
-<section class="rev band"><div class="wrap">
-  <div class="num">$100M<em>+</em></div>
-  <div><p>in revenue generated for brands and offers through paid social, search, video and affiliate traffic. Your brand could be the next line on that chart.</p><a class="btn b1" href="#contact">Talk to our team</a></div>
-</div></section>
-
-<section class="band" id="process"><div class="wrap">
+<section class="band tl" id="process"><div class="wrap">
   <div class="head">
-    <h2>How a BvGrowth engagement runs.</h2>
-    <p class="lead">No long onboarding decks. We get into your numbers, launch quickly, and only scale what's proven.</p>
+    <div><div class="kick" style="color:#b7a9ff">Process</div><h2>From first call to scale.</h2></div>
+    <p class="lead">No long onboarding. We get into your numbers, launch fast and only scale what's proven.</p>
   </div>
   <div class="steps" id="st"></div>
 </div></section>
 
-<section class="band ashb" id="faq"><div class="wrap faqw">
-  <div><h2>Frequently asked.</h2><p class="lead">Anything else? <a class="u" href="#contact">Ask us directly</a>.</p></div>
-  <div id="fq"></div>
+<section class="band" id="faq"><div class="wrap">
+  <div class="head"><div><div class="kick">FAQ</div><h2>Before you book.</h2></div><p class="lead">Short answers to what brands ask us most.</p></div>
+  <div class="faq" id="fq"></div>
 </div></section>
 
-<section class="band" id="contact"><div class="wrap contact">
+<section class="band ct" id="contact"><div class="wrap">
   <div>
-    <h2>Let's talk about your next stage of growth.</h2>
-    <p class="lead">Tell us about your brand or offer. We'll review your current channels and come back with a plan: where to spend, what to test first, and what it should return.</p>
-    <div class="ctl">
-      <div><b>Reply within one business day</b><span>From a senior media buyer, not a sales rep.</span></div>
-      <div><b>A plan, not a pitch</b><span>Where to spend, what to test first, and what it should return.</span></div>
-      <div><b>hello@bvgrowth.io</b><span>Prefer email? Write to us directly.</span></div>
-    </div>
+    <div class="kick" style="color:#b7a9ff">Contact</div>
+    <h2>Let's plot your next growth curve.</h2>
+    <p class="lead">Tell us about your brand or offer. We'll come back with where to spend, what to test first and what it should return.</p>
+    <ul class="pts"><li>Reply within one business day, from a senior media buyer</li><li>A plan, not a pitch</li><li>esteban@bvgrowth.io</li><li>407 Lincoln Road, Miami Beach, Florida 33139</li></ul>
   </div>
-  <form id="f" class="ashb" novalidate style="background:var(--ash)">
+  <form id="f" novalidate>
     <div class="seg" role="radiogroup" aria-label="I am">
       <label><input type="radio" name="t" value="brand" checked>Brand</label>
       <label><input type="radio" name="t" value="offer">CPA offer</label>
       <label><input type="radio" name="t" value="partner">Partner</label>
     </div>
-    <label>Name<input id="n" name="n" autocomplete="name" required></label>
-    <label>Work email<input id="e" name="e" type="email" autocomplete="email" required></label>
-    <label>Company / website<input id="w" name="w" autocomplete="url"></label>
-    <label>Monthly ad spend<select id="s" name="s"><option>Under $20k</option><option>$20k – $50k</option><option>$50k – $150k</option><option>$150k – $500k</option><option>$500k+</option><option>Prefer pay per result</option></select></label>
-    <label class="f">What do you want to grow?<textarea id="m" name="m" placeholder="Product, target CPA or ROAS, channels you run today…"></textarea></label>
-    <button class="btn b1" type="submit">Send</button>
+    <label>Name<input id="n" autocomplete="name" required></label>
+    <label>Work email<input id="e" type="email" autocomplete="email" required></label>
+    <label>Company / website<input id="w" autocomplete="url"></label>
+    <label>Monthly ad spend<select id="s"><option>Under $20k</option><option>$20k – $50k</option><option>$50k – $150k</option><option>$150k – $500k</option><option>$500k+</option><option>Prefer pay per result</option></select></label>
+    <label class="f">What do you want to grow?<textarea id="m" placeholder="Product, target CPA or ROAS, channels you run today…"></textarea></label>
+    <button class="btn bn" type="submit">Send</button>
     <p id="ok" aria-live="polite"></p>
   </form>
 </div></section>
 
 <footer><div class="wrap">
-  <div><a class="logo" href="#top"><i></i>BvGrowth</a><p style="max-width:34ch">Performance and affiliate marketing across Meta, TikTok, X, Snapchat, Google and YouTube.</p></div>
-  <div><h4>Services</h4><a href="#services">Paid social &amp; search</a><a href="#services">Affiliate marketing</a><a href="#services">Creative lab</a><a href="#services">Tracking</a></div>
-  <div><h4>Company</h4><a href="#model">How we work</a><a href="#cases">Case studies</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
-  <div><h4>Contact</h4><a href="#contact">Book a call</a><span>hello@bvgrowth.io</span></div>
-  <div class="bot"><span>© 2026 BvGrowth · bvgrowth.io</span><span>Privacy · Terms</span></div>
+  <a class="logo" href="#top"><svg width="22" height="22" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="8" fill="url(#lg)"/><path d="M6 18l5-5 3 3 6-7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>BvGrowth</a>
+  <address style="font-style:normal">407 Lincoln Road, Miami Beach, Florida 33139</address><span>© 2026 BvGrowth · bvgrowth.io</span>
+  <div class="fl"><a href="#services">Services</a><a href="#models">Models</a><a href="#cases">Results</a><a href="#contact">Contact</a><span>esteban@bvgrowth.io</span></div>
 </div></footer>
 
 <script>
 {
-const ic={
- media:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
- aff:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.6 10.6l6.8-3.2M8.6 13.4l6.8 3.2"/>',
- cre:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 8.5v6l5-3z"/>',
- data:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
- lp:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M8 13h8M8 17h5"/>',
- scale:'<path d="M12 3v18M5 10l7-7 7 7"/>'};
-const svc=[
- ['media','Paid social & search','Media buying on Meta, TikTok, X, Snapchat, Google and YouTube, planned as one budget and moved daily to whatever returns best.',['Meta','TikTok','X','Snapchat','Google','YouTube']],
- ['aff','Affiliate marketing','We run traffic to offers on CPA and revenue share, and build partner programs that bring you customers on a pay-per-result basis.',['CPA','Rev-share','Lead gen']],
- ['cre','Creative lab','UGC, hooks, statics and video built for each platform. New concepts every week, cut or scaled on data within days.',['UGC','Video ads','Statics']],
- ['lp','Landing pages & funnels','Advertorials, quizzes and pre-landers matched to the ad that sent the click, tested until conversion rate moves.',['Advertorials','Quizzes','CRO']],
- ['data','Tracking & attribution','Pixels, Conversions API and server-side events set up properly, so platforms optimize on real sales and you see true ROAS.',['CAPI','Server-side','Dashboards']],
- ['scale','Scaling playbook','Once a winner is found we scale it across platforms, countries and audiences while holding your target CAC.',['Cross-channel','New markets']]];
-const svg=k=>`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
-document.getElementById('svc').innerHTML=svc.map(([k,t,d,g])=>`<div class="cell"><div class="ic">${svg(k)}</div><h3>${t}</h3><p>${d}</p><div class="tags">${g.map(x=>`<em>${x}</em>`).join('')}</div></div>`).join('');
+const pl=['Meta','TikTok','X','Snapchat','Google','YouTube'];
+const row=pl.map(p=>`<span>${p}</span>`).join('')+'<span class="x">$100M+ revenue generated</span>';
+document.getElementById('pt').innerHTML=row+row;
 
-const spark=(pts,c)=>{const mx=Math.max(...pts),mn=Math.min(...pts),W=400,H=70;const p=pts.map((v,i)=>`${(i/(pts.length-1)*W).toFixed(1)},${(H-6-(v-mn)/(mx-mn)*(H-14)).toFixed(1)}`);return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="M${p.join(' L')} L${W},${H} L0,${H}Z" fill="${c}" opacity=".08"/><path d="M${p.join(' L')}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`};
 const cs=[
- ['Supplements brand','Meta + TikTok','3.8x','ROAS on new customers',[['Monthly revenue','$1.4M'],['CAC','−31%']],'Moved the account to Conversions API, built a weekly UGC pipeline and opened TikTok Shop alongside Spark Ads.',[3,4,4,6,7,9,11,14,15,18]],
- ['Home & kitchen brand','Meta + Google','2.9x','ROAS while doubling spend',[['Monthly revenue','$750k'],['CPA','−27%']],'Product-demo video on Meta and YouTube Shorts fed demand into Google Shopping and Performance Max, with landing pages rebuilt per hero product.',[2,3,5,5,8,9,12,13,16,19]],
- ['Lead gen offer','Affiliate · CPL','62k','qualified leads in 6 months',[['Payout model','CPL'],['Cost per lead','−40%']],'Ran our own budget on Snapchat, X and TikTok on a pay-per-lead deal, with quiz funnels that pre-qualified every lead.',[1,2,2,4,6,7,9,10,13,17]]];
-document.getElementById('cs').innerHTML=cs.map(([n,c,b,bl,m,h,s],i)=>`<article class="case"><div class="top"><div><small>${c}</small><h3>${n}</h3></div></div><div class="big">${b}</div><div class="bl">${bl}</div>${spark(s,i==1?'var(--brass)':'var(--em)')}<dl>${m.map(([a,v])=>`<div><dt>${a}</dt><dd>${v}</dd></div>`).join('')}</dl><p class="how">${h}</p></article>`).join('');
+ ['Meta + TikTok','Supplements brand','3.8x','ROAS on new customers','Moved the account to Conversions API, built a weekly UGC pipeline and opened TikTok Shop alongside Spark Ads.',[['Monthly revenue','$1.4M'],['CAC','−31%']]],
+ ['Meta + Google','Home & kitchen brand','2.9x','ROAS while doubling spend','Product-demo video on Meta and YouTube Shorts fed demand into Google Shopping and Performance Max, with landing pages rebuilt per hero product.',[['Monthly revenue','$750k'],['CPA','−27%']]],
+ ['Affiliate · CPL','Lead gen offer','62k','qualified leads in 6 months','Ran our own budget on Snapchat, X and TikTok on a pay-per-lead deal, with quiz funnels that pre-qualified every lead.',[['Payout model','CPL'],['Cost per lead','−40%']]]];
+document.getElementById('cs').innerHTML=cs.map(([t,n,b,bl,h,m])=>`<article class="case"><div class="big">${b}<small>${bl}</small></div><div><span class="tag">${t}</span><h3>${n}</h3><p>${h}</p></div><dl>${m.map(([a,v])=>`<div><dt>${a}</dt><dd>${v}</dd></div>`).join('')}</dl></article>`).join('');
 
-const st=[
- ['Week 1','Review & plan','We go through your accounts, tracking, margins and creative, then set the target CAC or ROAS we will be judged on.'],
- ['Week 2','Fix the foundation','Pixels, Conversions API and attribution set up properly, so every platform optimizes on real revenue.'],
- ['Weeks 3–6','Launch & test','First creative batch live on the strongest two or three channels. Structured tests on hooks, audiences and landing pages.'],
- ['Ongoing','Scale what works','Budget moves to proven winners and new platforms are added. Weekly reporting against the target, in plain numbers.']];
+const st=[['Week 1','Review & plan','Accounts, tracking, margins and creative. We agree the target CAC or ROAS we will be judged on.'],['Week 2','Foundation','Pixels, Conversions API and attribution set up so every platform optimizes on real revenue.'],['Weeks 3–6','Launch & test','First creative batch live on the strongest channels. Structured tests on hooks, audiences and pages.'],['Ongoing','Scale','Budget follows proven winners, new platforms come in, weekly reporting in plain numbers.']];
 document.getElementById('st').innerHTML=st.map(([w,t,d])=>`<div class="step"><b>${w}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const fq=[
- ['What is the minimum budget to work with you?','For managed paid media we usually start around $20k per month in ad spend. Below that, our affiliate pay-per-result model is often a better fit, because we fund the traffic.'],
- ['What is the difference between your two models?','With performance media we run your ad accounts with your budget and charge a fee linked to spend and results. With affiliate, we spend our own money buying traffic to your offer and get paid per sale, lead or install.'],
- ['Which platforms do you buy on?','Meta (Facebook and Instagram), TikTok, X, Snapchat, Google (Search, Shopping, Performance Max, App) and YouTube. We recommend the mix based on your product and margins, not on habit.'],
- ['Do you make the ads too?','Yes. Our creative lab produces UGC, video and static ads plus landing pages and advertorials. Creative is the biggest lever in paid social, so it is part of how we work.'],
- ['How do you report results?','A shared live dashboard plus a weekly review against the target we agreed: revenue, ROAS, CAC and what we are testing next.'],
- ['Who owns the ad accounts and data?','You do. On managed media we work inside your ad accounts, and your data stays yours if we ever part ways.']];
-document.getElementById('fq').innerHTML=fq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+const fq=[['What is the minimum budget?','For managed media we usually start around $20k a month in ad spend. Below that, the affiliate model is often a better fit, because we fund the traffic.'],['What is the difference between the two models?','Managed media runs on your ad accounts and budget, with a fee linked to spend and results. Affiliate means we spend our own money on traffic to your offer and get paid per sale, lead or install.'],['Which platforms do you buy on?','Meta (Facebook and Instagram), TikTok, X, Snapchat, Google (Search, Shopping, Performance Max, App) and YouTube, mixed according to your product and margins.'],['Do you make the ads?','Yes. Our creative studio produces UGC, video and static ads plus landing pages and advertorials.'],['How do you report results?','A shared live dashboard plus a weekly review against the agreed target: revenue, ROAS, CAC and what we test next.'],['Who owns the accounts and data?','You do. On managed media we work inside your ad accounts, and your data stays yours.']];
+document.getElementById('fq').innerHTML=fq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-const tk=[['Revenue generated','$100M<em>+</em>'],['Meta','Facebook · Instagram'],['TikTok','Spark Ads · TopView'],['X','Promoted posts'],['Snapchat','Story & Spotlight'],['Google','Search · PMax · App'],['YouTube','In-stream · Shorts'],['Models','Managed media · CPA · Rev-share']];
-const row=tk.map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join('');
-document.getElementById('tk').innerHTML=row+row;
-
-const mx=[['Meta',38,'var(--em)'],['TikTok',24,'var(--em)'],['Google',16,'var(--brass)'],['YouTube',10,'var(--brass)'],['Snapchat',7,'var(--ink)'],['X',5,'var(--ink)']];
-document.getElementById('mx').innerHTML=mx.map(([n,v,c])=>`<div><span>${n}</span><i style="--w:${v/38*100}%;--c:${c}"></i><em>${v}%</em></div>`).join('');
-
-const a=[4,5,5,7,8,8,10,12,13,15,17,20],b=[3,3,4,4,5,6,6,7,8,8,9,10];
-const P=d=>d.map((v,i)=>`${(i/11*400).toFixed(1)},${(200-v/20*180).toFixed(1)}`).join(' L');
-document.getElementById('ch').innerHTML=[50,100,150].map(y=>`<line x1="0" x2="400" y1="${y}" y2="${y}" stroke="var(--line)" vector-effect="non-scaling-stroke"/>`).join('')+
-`<path d="M${P(a)} L400,210 L0,210Z" fill="var(--em)" opacity=".08"/><path d="M${P(a)}" fill="none" stroke="var(--em)" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M${P(b)}" fill="none" stroke="var(--brass)" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>`;
+const box=document.getElementById('hc'),sv=document.getElementById('hs');
+const draw=()=>{const W=box.clientWidth,H=box.clientHeight,sm=W<520;const N=40,pts=[];
+ for(let i=0;i<=N;i++){const t=i/N;const y=Math.pow(t,2.1)*.82+t*.1+Math.sin(t*14)*.012*t;pts.push([t*W,H-24-y*(H-70)])}
+ const d='M'+pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' L');
+ const ms=[[.06,'Meta'],[.24,'TikTok'],[.42,'Google'],[.6,'YouTube'],[.76,'Snapchat'],[.9,'X']];
+ const grid=[.25,.5,.75].map(g=>`<line x1="0" x2="${W}" y1="${(H*g).toFixed(0)}" y2="${(H*g).toFixed(0)}" stroke="rgba(255,255,255,.07)"/>`).join('');
+ const mk=ms.map(([t,l],i)=>{const p=pts[Math.round(t*N)],up=i%2==0,ly=p[1]+(up?-34:30);const w=l.length*8+22;if(sm&&i%2)return `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#fff"/>`;
+  return `<line x1="${p[0]}" x2="${p[0]}" y1="${p[1]}" y2="${ly+(up?10:-10)}" stroke="rgba(255,255,255,.25)"/><circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#0a0a1f" stroke="#fff" stroke-width="2"/><rect x="${Math.min(Math.max(p[0]-w/2,0),W-w)}" y="${ly-12}" width="${w}" height="24" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.2)"/><text x="${Math.min(Math.max(p[0],w/2),W-w/2)}" y="${ly+4.5}" text-anchor="middle" font-family="Manrope" font-weight="700" font-size="12.5" fill="#fff">${l}</text>`}).join('');
+ const e=pts[N];
+ sv.innerHTML=`<defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#6d4aff"/><stop offset="1" stop-color="#3d7bff"/></linearGradient><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6d4aff" stop-opacity=".35"/><stop offset="1" stop-color="#6d4aff" stop-opacity="0"/></linearGradient><filter id="gf" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="6"/></filter></defs>${grid}
+ <path d="${d} L${W},${H} L0,${H}Z" fill="url(#ga)"/><path d="${d}" stroke="url(#gl)" stroke-width="7" fill="none" opacity=".7" filter="url(#gf)"/><path class="draw" d="${d}" stroke="url(#gl)" stroke-width="3" fill="none" stroke-linecap="round"/>${mk}
+ <circle cx="${e[0]-2}" cy="${e[1]}" r="7" fill="#3d7bff" stroke="#fff" stroke-width="2.5"/>`};
+const ro=new ResizeObserver(draw);ro.observe(box);
 
 const f=document.getElementById('f'),ok=document.getElementById('ok');
-f.addEventListener('submit',e=>{e.preventDefault();ok.className='';const n=document.getElementById('n'),em=document.getElementById('e');
+f.addEventListener('submit',ev=>{ev.preventDefault();const n=document.getElementById('n'),em=document.getElementById('e');
  if(!n.value.trim()){ok.textContent='Please add your name.';n.focus();return}
  if(!/^\S+@\S+\.\S+$/.test(em.value)){ok.textContent='Please add a valid work email.';em.focus();return}
- ok.className='y';ok.textContent='Thanks, '+n.value.trim()+'. This form is a preview: it gets connected to your inbox or CRM when the site goes live on bvgrowth.io.';});
+ ok.textContent='Thanks, '+n.value.trim()+'. This form is a preview: it gets connected to your inbox or CRM once the site is live on bvgrowth.io.';});
 }
 </script>
 </body>
